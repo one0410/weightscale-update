@@ -1,10 +1,10 @@
 {
-  "version": "2.0.1",
-  "notes": "WeightScale 2.0.1",
-  "pubDate": "2026-12-10T13:24:45.287Z",
-  "file": "WeightScale-2.0.1.exe",
-  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.1/WeightScale-2.0.1.exe",
+  "version": "2.0.2",
+  "notes": "WeightScale 2.0.2",
+  "pubDate": "2026-12-10T13:49:42.804Z",
+  "file": "WeightScale-2.0.2.exe",
+  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.2/WeightScale-2.0.2.exe",
   "size": 4796928,
-  "sha256": "cb7251abc0ba21cbc0d043b6c311bcd25bf58c3b22fab6c6fa9d3bc531432006",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcGJoOUNwWm1lRlJXSmU2OEhZNzg4cWJIL0g4aFhXeHpUR1JWRVJFa3c5TkUyTStWaGdVVnE5MXQ1VlN5Y2h6bFZKNFQ0ejIzdTBVQkVNekxsN2lFd2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MDg1CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjEuZXhlCk91a3NMRmwrT3kwTnZ5MStFS1lEQloxZ2hUSEFEWktDZVZ0eWlyM0dTN0xsejVyd3BYSHpsdU4rS2RIc0JteEd3NzNuUHpxSW1VOU0zbkg3R2YweENBPT0K"
+  "sha256": "63d1be9a73201854c705162b6bda0eb2a115c15ff1024c877620889ee7c0b37c",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFhPdk4rS09tOXdsYW42N0x0Ymh1aWtoK0RhckRFbVFBZTJJaExGVExWVTAzYitMWm5XZWJNS2RsMmNHY3BURFVrWDlBcVBhb0YrbTBjelR5dVRrMHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwNTgyCWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjIuZXhlCkQ0ZDJRK3ZnM3RzczZhSWlLMGpxbTNTNjFXQ3F1S3BVaFJBOTBSdUw0VWR6U1hjc3pkSGFYdXJhKzJKOUxLRGVJaXpYY0xCQkg4NCtlU1c2eXAzcENnPT0K"
 }
