@@ -1,10 +1,10 @@
 {
   "version": "2.0.9",
-  "notes": "2.0.9：設定頁新增更新管道選單（stable / dev）",
-  "pubDate": "2026-12-13T11:21:53.365Z",
+  "notes": "設定頁新增「畫面與隱私」: 姓名 / 身分證遮蔽等開關",
+  "pubDate": "2026-12-13T11:26:20.475Z",
   "file": "WeightScale-2.0.9.exe",
   "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.9/WeightScale-2.0.9.exe",
   "size": 4996608,
-  "sha256": "00fc7cc47adb1e37ed343c1a08d3b29b7417b256067e018c316b41cb278979ee",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFlWZzBEVytPSzNDNjFHN0xEeTVYcU9rUFc0dkp6Sms3YmdaQWlzZ3c2ekFCL2puMXlJOTZBS05XSUpCbUhKbmhOL3ZLZmNrMEgvZlBBM0VxR0oxUlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwOTEzCWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjkuZXhlClFyNktGaDRLcjVpMW1zWnZSR3dpN1Y4eVBJMGYxbm9STHlnMzM2V3hLaGMyS1JWWXpQK28zZVI3NGRrWGZLQnNibmJxSkt2MzZlVER5MjR5YlZEZkR3PT0K"
+  "sha256": "295e9881409a27d26106086632b101dd0f1aebc9cf732a8a33bf3c46d572fb0e",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFplcXk5SWY3bkNneXQrYWlxS1RETjhRR2ZXM1dleDRBdFlzTkowYm40T3ZjdTJTZk0rT2pPcFdjTUJPUVdiRzNqd0Nrb293WHkydW5BYzdvRHZTU1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYxMTgwCWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjkuZXhlCjR2am54Y09UQUtiTFpwamdlUEV6T20xSWxWM2ljYjFVUlMxYXlSSjBRTjd1VkdXT0RSWHNnRUNMbEF5a0JsN2dEUHp5bXdaUGFLWGZPZFNQRzlINERRPT0K"
 }
