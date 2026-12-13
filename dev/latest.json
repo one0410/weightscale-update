@@ -1,10 +1,10 @@
 {
-  "version": "2.0.10",
-  "notes": "2.0.10：設定頁新增「畫面與隱私」（姓名、身分證遮蔽）與更新管道選單",
-  "pubDate": "2026-12-13T11:31:33.837Z",
-  "file": "WeightScale-2.0.10.exe",
-  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.10/WeightScale-2.0.10.exe",
-  "size": 4996608,
-  "sha256": "f44e815658f684d50882b28ed34bcd2375bfc427d42a7788d9a46161a5cc2f60",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFZYbjg4VThzV0tXQW1VR2xweEtKNGw2OHlsQXA5TEwxbzNBaHJhZnExTUZSc0ZtakZ5eUpPK2JNdUwrd0c5ckdSZEU2endmZGdlQ3JveE1kRzdneUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYxNDkzCWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjEwLmV4ZQoyMXVPSElISWJBUk5WekNUVW5RNDltdDIyOWdSek80NndtcTR0MEZRZE9iQ0xYUmU1bkg5MTFLQzRLcy9Pc29mM04yaVBUb2tGVFBVVy9xUEV1MmpCUT09Cg=="
+  "version": "2.0.11",
+  "notes": "2.0.11：設定頁新增「基本設定」（醫院名稱、Logo、主色、開機自動啟動）與「量測流程」",
+  "pubDate": "2026-12-13T11:45:06.761Z",
+  "file": "WeightScale-2.0.11.exe",
+  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.11/WeightScale-2.0.11.exe",
+  "size": 5022720,
+  "sha256": "5ee070d0b67b0a2ec58793857bf5469f8276d3381ae3bb784d178be0576b1366",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFJyNGsvZUN3SjFlZDZ5aVdKVG1OekowMnVTM3ZFbmF4QUNaOG1URUhPaUlDNHJXUDdTTzVIbUpkMUpNSldsV1BjN0YyQ3FsUHZ1S0l3K21EemQ3MEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYyMzA2CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjExLmV4ZQpQOUhxMzZCcjJLRFQ1Sk1FL0E1Sm9SSE9kYk1NRDNoMVhBY2dxZHB4ZGtaM1NGbmx0bmRTMnJCQkpaclc1SFN1VGZXbW44aElOYVdCWjROSWh6eTBEdz09Cg=="
 }
