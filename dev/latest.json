@@ -1,10 +1,10 @@
 {
-  "version": "2.0.8",
-  "notes": "2.0.8：修正寬螢幕與放大字級時數值被截斷、各解析度排版調整",
-  "pubDate": "2026-12-13T07:41:32.452Z",
-  "file": "WeightScale-2.0.8.exe",
-  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.8/WeightScale-2.0.8.exe",
+  "version": "2.0.9",
+  "notes": "2.0.9：設定頁新增更新管道選單（stable / dev）",
+  "pubDate": "2026-12-13T11:21:53.365Z",
+  "file": "WeightScale-2.0.9.exe",
+  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.9/WeightScale-2.0.9.exe",
   "size": 4996608,
-  "sha256": "8c55994dad5d4c1cb840431bb8abb514af0a83e31ccaac86c095e7ed85c015d3",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcGJaenRUUlFvcUxrbVpCM2dGSnRldVloc0lqbVNwTGorYWZFaXYycXV5QjNuNmJ6V0QxKzFnaVJ5MzZVUkpWd0F6cU9EZlpjUzB3cHRHL0tCU1NTNHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ0OTI0CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjguZXhlCmJjVGlRNVVIVG10TDd2U1lEKzkxSXJBTStqSnFBZnhhc1ZMSEdiVUR3V0tLaXFKU0YxUkdOZENxb0dKK1ZxK1Z4REUzOGtOYWxmTlI1YTFsVVMrZ0FnPT0K"
+  "sha256": "00fc7cc47adb1e37ed343c1a08d3b29b7417b256067e018c316b41cb278979ee",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFlWZzBEVytPSzNDNjFHN0xEeTVYcU9rUFc0dkp6Sms3YmdaQWlzZ3c2ekFCL2puMXlJOTZBS05XSUpCbUhKbmhOL3ZLZmNrMEgvZlBBM0VxR0oxUlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYwOTEzCWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjkuZXhlClFyNktGaDRLcjVpMW1zWnZSR3dpN1Y4eVBJMGYxbm9STHlnMzM2V3hLaGMyS1JWWXpQK28zZVI3NGRrWGZLQnNibmJxSkt2MzZlVER5MjR5YlZEZkR3PT0K"
 }
