@@ -1,10 +1,10 @@
 {
-  "version": "2.0.12",
-  "notes": "2.0.12：上傳結果改成大勾勾／叉叉（全畫面動畫＋身分區）與提示音",
-  "pubDate": "2026-12-15T15:55:36.310Z",
-  "file": "WeightScale-2.0.12.exe",
-  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.12/WeightScale-2.0.12.exe",
+  "version": "2.0.13",
+  "notes": "2.0.13：鍵盤／條碼輸入的身分可以按「取消輸入」馬上回到待機",
+  "pubDate": "2026-12-16T02:12:57.279Z",
+  "file": "WeightScale-2.0.13.exe",
+  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.13/WeightScale-2.0.13.exe",
   "size": 5026816,
-  "sha256": "f501e45c9577bc788e2d892a43e476e86702f6da04cad6d19ff7193dc8e91985",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFJISmphdTFtbE0rNzIwbEMzcjBVYjJGa3FOaWJ2RmZmNC8zb3dDUldrVU53d2JhNkxrZ3ZDdS9FM2w4WlQ2MnQ4TWVvS0NOR21seFN4ZjZZdGs0RmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUwMTM2CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjEyLmV4ZQowbHZ2M1ZxV0VKR2g5U0dBWmdwOXhpYm1aZE0xSWlRcUxmRXpCVnM3NXltK0ZrV3B1R0hSMmlyVjlHZ0lBR1k3dkxIUFptbWI0MFV0MHZTZTBVOVdBZz09Cg=="
+  "sha256": "df63dcb930355972e0ea4b7735d227c0f503ca49a6007518033696f25be2474c",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFNUL3kvS3pjZTFlWVB1ZklUeklZU3ZzWWdJSXhSTXJGSmNOQlhYZ08xSUExUkRCV0Q4VTQwZXplaElEUzc2dnF5UGZJcFZPeVlYYlp0VnVaU2JqbUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg3MTc2CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjEzLmV4ZQpXdnA2MGJUc24xVTU1ZHVEalk4NGc2T1M4UWVLOUNQNThDUVZ0SDRkNDVNQTdqOHNTeHpLQ2s2MlVFdGZqbW1BNVRsMFpTbTJLemVKN05qdEFwQytBQT09Cg=="
 }
