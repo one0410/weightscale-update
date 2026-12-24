@@ -1,10 +1,10 @@
 {
-  "version": "2.0.13",
-  "notes": "2.0.13：鍵盤／條碼輸入的身分可以按「取消輸入」馬上回到待機",
-  "pubDate": "2026-12-16T05:08:33.014Z",
-  "file": "WeightScale-2.0.13.exe",
-  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.13/WeightScale-2.0.13.exe",
+  "version": "2.0.14",
+  "notes": "2.0.14：修正三重上傳失敗（血壓、心率改送整數，跟 V1 一樣）",
+  "pubDate": "2026-12-24T06:23:47.115Z",
+  "file": "WeightScale-2.0.14.exe",
+  "url": "https://github.com/one0410/weightscale-update/releases/download/v2.0.14/WeightScale-2.0.14.exe",
   "size": 5026816,
-  "sha256": "df63dcb930355972e0ea4b7735d227c0f503ca49a6007518033696f25be2474c",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFNUL3kvS3pjZTFlWVB1ZklUeklZU3ZzWWdJSXhSTXJGSmNOQlhYZ08xSUExUkRCV0Q4VTQwZXplaElEUzc2dnF5UGZJcFZPeVlYYlp0VnVaU2JqbUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzg3MTc2CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjEzLmV4ZQpXdnA2MGJUc24xVTU1ZHVEalk4NGc2T1M4UWVLOUNQNThDUVZ0SDRkNDVNQTdqOHNTeHpLQ2s2MlVFdGZqbW1BNVRsMFpTbTJLemVKN05qdEFwQytBQT09Cg=="
+  "sha256": "d2158f3a590fe36284abb0dfb4e22c3371e34f5908c8ebd255b944496c0553b0",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUFZIYVBBRkVKcFJnSGVaSVkzSlozaW9OZ0krYTh0djMrT3lIanptRXlTZmtPb3JmWnVvR3k3WXJwUDFCMGVtTzJBV24rakZPUmhlbVFTeDN6M1pnVzRzQlR3S0tweWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDkzMzQ2CWZpbGU6V2VpZ2h0U2NhbGUtMi4wLjE0LmV4ZQphazBUeWQ4TnlDZWFMcFR5THJoMnJGNnJWSkcwNXh2Q2lzNGUxaW0xZWprOVN0SWJRN2VTbEYrL3doRWR1UGRqbit6ejZVQXR2MU03QXRZb3JrOFFBdz09Cg=="
 }
